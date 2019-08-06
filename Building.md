@@ -7,6 +7,12 @@ oe-pro/poky$ . ./oe-init-build-env
 ```
 
 ```
+bitbake -c cleanall linux-quic
+bitbake linux-quic
+./tmp-glibc/deploy/images/apq8096/apq8096-boot.img
+```
+
+```
 oe-pro/poky/build$ bitbake -c listtasks linux-quic
 Loading cache: 100% |#######################################################| ETA:  00:00:00
 Loaded 3441 entries from dependency cache.
