@@ -3,11 +3,11 @@ export MACHINE=apq8096
 ```
 
 ```
-mereweth@eneg:~/science-heli/oe-pro/poky$ . ./oe-init-build-env
+oe-pro/poky$ . ./oe-init-build-env
 ```
 
 ```
-mereweth@eneg:~/science-heli/oe-pro/poky/build$ bitbake -c listtasks linux-quic
+oe-pro/poky/build$ bitbake -c listtasks linux-quic
 Loading cache: 100% |#######################################################| ETA:  00:00:00
 Loaded 3441 entries from dependency cache.
 NOTE: Resolving any missing task queue dependencies
